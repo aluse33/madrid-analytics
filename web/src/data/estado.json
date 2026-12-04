@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-04T05:34+00:00",
+ "actualizado": "2026-12-04T11:43+00:00",
  "temporada": "2026/27",
  "partidos_jugados": 10,
  "ultimo_partido": "2026-10-25T20:00Z",
  "muestra": false,
  "fallos": [
-  "understat 2026-2027: Failed to download the required TLS library."
+  "understat 2026-2027: Expecting value: line 1 column 1 (char 0)"
  ]
 }
