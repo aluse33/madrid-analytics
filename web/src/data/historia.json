@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-19",
  "palmares": [
   {
    "tipo": "Nacional",
@@ -168,7 +168,7 @@
    ]
   },
   {
-   "tipo": "Europeo",
+   "tipo": "International",
    "competicion_en": "Latin Cup",
    "competicion": "Copa Latina",
    "titulos": 2,
@@ -219,7 +219,7 @@
    "competicion_en": "FIFA Intercontinental Cup",
    "competicion": "Copa Intercontinental de la FIFA",
    "titulos": 1,
-   "compartido": true,
+   "compartido": false,
    "temporadas": [
     "2024"
    ]
@@ -4037,17 +4037,23 @@
    "ronda": "League phase",
    "rival": "PSV Eindhoven",
    "marcador": "5–1 (H)"
+  },
+  {
+   "temporada": "2026–27",
+   "ronda": "League phase",
+   "rival": "Arsenal",
+   "marcador": "4–2 (A)"
   }
  ],
  "europa_resumen": [
   {
    "competicion": "European Cup / Champions League",
-   "pj": 522,
-   "v": 316,
+   "pj": 523,
+   "v": 317,
    "e": 85,
    "d": 121,
-   "gf": 1155,
-   "gc": 586
+   "gf": 1159,
+   "gc": 588
   },
   {
    "competicion": "Cup Winners' Cup",
@@ -4114,12 +4120,12 @@
   },
   {
    "competicion": "Total",
-   "pj": 660,
-   "v": 396,
+   "pj": 661,
+   "v": 397,
    "e": 108,
    "d": 156,
-   "gf": 1418,
-   "gc": 731
+   "gf": 1422,
+   "gc": 733
   }
  ],
  "finales": [
@@ -5125,12 +5131,12 @@
    "nombre": "José Mourinho",
    "desde": "11 June 2026",
    "hasta": "Present",
-   "pj": 16,
-   "v": 14,
-   "e": 0,
-   "d": 2,
-   "gf": 44,
-   "gc": 17,
+   "pj": 23,
+   "v": 19,
+   "e": 1,
+   "d": 3,
+   "gf": 66,
+   "gc": 24,
    "titulos": null
   }
  ],
